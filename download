@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+*.docx
+!modelo_controle.docx
+teste_*.docx
+.venv/
+venv/
